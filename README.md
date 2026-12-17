@@ -1,18 +1,18 @@
 # Portfolio Mounir — index du projet
 
-Le projet contient quatre pages statiques, chacune avec ses dossiers `html`, `css`, `js` et `docs`. La présentation et les interactions existantes ont été conservées ; les styles et scripts embarqués ont été externalisés, y compris les paramètres fixes des particules.
+Le projet contient quatre pages statiques. La page d?accueil `index.html` se trouve ? la racine, ? c?t? de ce README ; ses styles, scripts et documents restent dans `index/css`, `index/js` et `index/docs`. Les trois autres pages conservent leurs dossiers `html`, `css`, `js` et `docs`. La présentation et les interactions existantes ont été conservées ; les styles et scripts embarqués ont été externalisés, y compris les paramètres fixes des particules.
 
 ## Ouvrir le site
 
-Ouvrir [la page d’accueil](index/html/index.html) dans un navigateur. Les liens relatifs fonctionnent également en ouvrant les fichiers directement. Il n’y a plus de `index.html` à la racine : pour un hébergement, utiliser `/index/html/index.html` comme point d’entrée ou configurer la route d’accueil.
+Ouvrir [la page d’accueil](index.html) dans un navigateur. Les liens relatifs fonctionnent également en ouvrant les fichiers directement. Il n’y a plus de `index.html` à la racine : pour un hébergement, utiliser `/index.html` comme point d’entrée ou configurer la route d’accueil.
 
-Pour servir le projet localement depuis ce dossier : `python -m http.server 8000`, puis ouvrir `http://localhost:8000/index/html/index.html`.
+Pour servir le projet localement depuis ce dossier : `python -m http.server 8000`, puis ouvrir `http://localhost:8000/index.html`.
 
 ## Pages et documentation
 
 | Page | HTML | CSS | JavaScript | Cours et documentation |
 | --- | --- | --- | --- | --- |
-| index | [index.html](index/html/index.html) | [index.css](index/css/index.css) | [index.js](index/js/index.js) | [docs](index/docs/README.md) |
+| index | [index.html](index.html) | [index.css](index/css/index.css) | [index.js](index/js/index.js) | [docs](index/docs/README.md) |
 | services | [services.html](services/html/services.html) | [services.css](services/css/services.css) | [services.js](services/js/services.js) | [docs](services/docs/README.md) |
 | projects | [projects.html](projects/html/projects.html) | [projects.css](projects/css/projects.css) | [projects.js](projects/js/projects.js) | [docs](projects/docs/README.md) |
 | contact | [contact.html](contact/html/contact.html) | [contact.css](contact/css/contact.css) | [contact.js](contact/js/contact.js) | [docs](contact/docs/README.md) |
@@ -21,8 +21,8 @@ Pour servir le projet localement depuis ce dossier : `python -m http.server 8000
 
 ```text
 README.md
+index.html
 index/
-  html/index.html
   css/index.css
   css/style-original.css
   js/index.js

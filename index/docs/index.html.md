@@ -1,6 +1,6 @@
 # Explication de `index.html` — page index
 
-Fichier étudié : [index.html](../html/index.html). Nombre de lignes : **131**. Chaque numéro ci-dessous correspond à une ligne réelle, y compris les lignes vides.
+Fichier étudié : [index.html](../../index.html). Nombre de lignes : **131**. Chaque numéro ci-dessous correspond à une ligne réelle, y compris les lignes vides.
 
 ## Rôle et choix de conception
 
@@ -71,10 +71,10 @@ Pour les formulaires : label/for et input/id relient le nom du champ à la saisi
 ### Ligne 7
 
 ```html
-    <link rel="stylesheet" href="../css/index.css" />
+    <link rel="stylesheet" href="index/css/index.css" />
 ```
 
-`<link>` : référence à une ressource externe. `rel="stylesheet"` indique que la ressource liée est une feuille de style, afin que le navigateur l’applique. `href="../css/index.css"` donne la destination relative au HTML courant ; chaque `..` remonte d’un dossier, ce qui permet de déplacer le projet sans nom de domaine fixe.
+`<link>` : référence à une ressource externe. `rel="stylesheet"` indique que la ressource liée est une feuille de style, afin que le navigateur l’applique. `href="index/css/index.css"` donne la destination relative au HTML courant ; chaque `..` remonte d’un dossier, ce qui permet de déplacer le projet sans nom de domaine fixe.
 
 ### Ligne 8
 
@@ -287,10 +287,10 @@ Ligne vide : aère la structure du fichier ; dans pre, les espaces et retours pe
 ### Ligne 34
 
 ```html
-        <a class="logo" href="../../index/html/index.html">Mounir<span>develops.</span></a>
+        <a class="logo" href="index.html">Mounir<span>develops.</span></a>
 ```
 
-`<a>` : lien de navigation, utilisable au clavier sans gestionnaire JavaScript. `class="logo"` associe les classes CSS réutilisables ; les noms séparés par des espaces se cumulent. `href="../../index/html/index.html"` donne la destination relative au HTML courant ; chaque `..` remonte d’un dossier, ce qui permet de déplacer le projet sans nom de domaine fixe. Texte affiché : « Mounir ». Le conserver dans le HTML rend le contenu disponible sans exécution JavaScript ; dans title, il nomme l’onglet. `<span>` : conteneur en ligne pour cibler un fragment de texte ou un décor.  Texte affiché : « develops. ». Le conserver dans le HTML rend le contenu disponible sans exécution JavaScript ; dans title, il nomme l’onglet. `</span>` ferme cet élément et délimite son contenu, afin de conserver une arborescence HTML correcte. `</a>` ferme cet élément et délimite son contenu, afin de conserver une arborescence HTML correcte.
+`<a>` : lien de navigation, utilisable au clavier sans gestionnaire JavaScript. `class="logo"` associe les classes CSS réutilisables ; les noms séparés par des espaces se cumulent. `href="index.html"` donne la destination relative au HTML courant ; chaque `..` remonte d’un dossier, ce qui permet de déplacer le projet sans nom de domaine fixe. Texte affiché : « Mounir ». Le conserver dans le HTML rend le contenu disponible sans exécution JavaScript ; dans title, il nomme l’onglet. `<span>` : conteneur en ligne pour cibler un fragment de texte ou un décor.  Texte affiché : « develops. ». Le conserver dans le HTML rend le contenu disponible sans exécution JavaScript ; dans title, il nomme l’onglet. `</span>` ferme cet élément et délimite son contenu, afin de conserver une arborescence HTML correcte. `</a>` ferme cet élément et délimite son contenu, afin de conserver une arborescence HTML correcte.
 
 ### Ligne 35
 
@@ -303,34 +303,34 @@ Ligne vide : aère la structure du fichier ; dans pre, les espaces et retours pe
 ### Ligne 36
 
 ```html
-          <a class="active" href="../../index/html/index.html">home</a>
+          <a class="active" href="index.html">home</a>
 ```
 
-`<a>` : lien de navigation, utilisable au clavier sans gestionnaire JavaScript. `class="active"` associe les classes CSS réutilisables ; les noms séparés par des espaces se cumulent. `href="../../index/html/index.html"` donne la destination relative au HTML courant ; chaque `..` remonte d’un dossier, ce qui permet de déplacer le projet sans nom de domaine fixe. Texte affiché : « home ». Le conserver dans le HTML rend le contenu disponible sans exécution JavaScript ; dans title, il nomme l’onglet. `</a>` ferme cet élément et délimite son contenu, afin de conserver une arborescence HTML correcte.
+`<a>` : lien de navigation, utilisable au clavier sans gestionnaire JavaScript. `class="active"` associe les classes CSS réutilisables ; les noms séparés par des espaces se cumulent. `href="index.html"` donne la destination relative au HTML courant ; chaque `..` remonte d’un dossier, ce qui permet de déplacer le projet sans nom de domaine fixe. Texte affiché : « home ». Le conserver dans le HTML rend le contenu disponible sans exécution JavaScript ; dans title, il nomme l’onglet. `</a>` ferme cet élément et délimite son contenu, afin de conserver une arborescence HTML correcte.
 
 ### Ligne 37
 
 ```html
-          <a href="../../services/html/services.html">services</a>
+          <a href="services/html/services.html">services</a>
 ```
 
-`<a>` : lien de navigation, utilisable au clavier sans gestionnaire JavaScript. `href="../../services/html/services.html"` donne la destination relative au HTML courant ; chaque `..` remonte d’un dossier, ce qui permet de déplacer le projet sans nom de domaine fixe. Texte affiché : « services ». Le conserver dans le HTML rend le contenu disponible sans exécution JavaScript ; dans title, il nomme l’onglet. `</a>` ferme cet élément et délimite son contenu, afin de conserver une arborescence HTML correcte.
+`<a>` : lien de navigation, utilisable au clavier sans gestionnaire JavaScript. `href="services/html/services.html"` donne la destination relative au HTML courant ; chaque `..` remonte d’un dossier, ce qui permet de déplacer le projet sans nom de domaine fixe. Texte affiché : « services ». Le conserver dans le HTML rend le contenu disponible sans exécution JavaScript ; dans title, il nomme l’onglet. `</a>` ferme cet élément et délimite son contenu, afin de conserver une arborescence HTML correcte.
 
 ### Ligne 38
 
 ```html
-          <a href="../../projects/html/projects.html">projects</a>
+          <a href="projects/html/projects.html">projects</a>
 ```
 
-`<a>` : lien de navigation, utilisable au clavier sans gestionnaire JavaScript. `href="../../projects/html/projects.html"` donne la destination relative au HTML courant ; chaque `..` remonte d’un dossier, ce qui permet de déplacer le projet sans nom de domaine fixe. Texte affiché : « projects ». Le conserver dans le HTML rend le contenu disponible sans exécution JavaScript ; dans title, il nomme l’onglet. `</a>` ferme cet élément et délimite son contenu, afin de conserver une arborescence HTML correcte.
+`<a>` : lien de navigation, utilisable au clavier sans gestionnaire JavaScript. `href="projects/html/projects.html"` donne la destination relative au HTML courant ; chaque `..` remonte d’un dossier, ce qui permet de déplacer le projet sans nom de domaine fixe. Texte affiché : « projects ». Le conserver dans le HTML rend le contenu disponible sans exécution JavaScript ; dans title, il nomme l’onglet. `</a>` ferme cet élément et délimite son contenu, afin de conserver une arborescence HTML correcte.
 
 ### Ligne 39
 
 ```html
-          <a href="../../contact/html/contact.html">contact</a>
+          <a href="contact/html/contact.html">contact</a>
 ```
 
-`<a>` : lien de navigation, utilisable au clavier sans gestionnaire JavaScript. `href="../../contact/html/contact.html"` donne la destination relative au HTML courant ; chaque `..` remonte d’un dossier, ce qui permet de déplacer le projet sans nom de domaine fixe. Texte affiché : « contact ». Le conserver dans le HTML rend le contenu disponible sans exécution JavaScript ; dans title, il nomme l’onglet. `</a>` ferme cet élément et délimite son contenu, afin de conserver une arborescence HTML correcte.
+`<a>` : lien de navigation, utilisable au clavier sans gestionnaire JavaScript. `href="contact/html/contact.html"` donne la destination relative au HTML courant ; chaque `..` remonte d’un dossier, ce qui permet de déplacer le projet sans nom de domaine fixe. Texte affiché : « contact ». Le conserver dans le HTML rend le contenu disponible sans exécution JavaScript ; dans title, il nomme l’onglet. `</a>` ferme cet élément et délimite son contenu, afin de conserver une arborescence HTML correcte.
 
 ### Ligne 40
 
@@ -479,18 +479,18 @@ Texte affiché : « sharp interfaces, zero fluff. ». Le conserver dans le HTML 
 ### Ligne 58
 
 ```html
-            <a class="btn primary" href="../../projects/html/projects.html">view projects</a>
+            <a class="btn primary" href="projects/html/projects.html">view projects</a>
 ```
 
-`<a>` : lien de navigation, utilisable au clavier sans gestionnaire JavaScript. `class="btn primary"` associe les classes CSS réutilisables ; les noms séparés par des espaces se cumulent. `href="../../projects/html/projects.html"` donne la destination relative au HTML courant ; chaque `..` remonte d’un dossier, ce qui permet de déplacer le projet sans nom de domaine fixe. Texte affiché : « view projects ». Le conserver dans le HTML rend le contenu disponible sans exécution JavaScript ; dans title, il nomme l’onglet. `</a>` ferme cet élément et délimite son contenu, afin de conserver une arborescence HTML correcte.
+`<a>` : lien de navigation, utilisable au clavier sans gestionnaire JavaScript. `class="btn primary"` associe les classes CSS réutilisables ; les noms séparés par des espaces se cumulent. `href="projects/html/projects.html"` donne la destination relative au HTML courant ; chaque `..` remonte d’un dossier, ce qui permet de déplacer le projet sans nom de domaine fixe. Texte affiché : « view projects ». Le conserver dans le HTML rend le contenu disponible sans exécution JavaScript ; dans title, il nomme l’onglet. `</a>` ferme cet élément et délimite son contenu, afin de conserver une arborescence HTML correcte.
 
 ### Ligne 59
 
 ```html
-            <a class="btn ghost" href="../../contact/html/contact.html">contact me</a>
+            <a class="btn ghost" href="contact/html/contact.html">contact me</a>
 ```
 
-`<a>` : lien de navigation, utilisable au clavier sans gestionnaire JavaScript. `class="btn ghost"` associe les classes CSS réutilisables ; les noms séparés par des espaces se cumulent. `href="../../contact/html/contact.html"` donne la destination relative au HTML courant ; chaque `..` remonte d’un dossier, ce qui permet de déplacer le projet sans nom de domaine fixe. Texte affiché : « contact me ». Le conserver dans le HTML rend le contenu disponible sans exécution JavaScript ; dans title, il nomme l’onglet. `</a>` ferme cet élément et délimite son contenu, afin de conserver une arborescence HTML correcte.
+`<a>` : lien de navigation, utilisable au clavier sans gestionnaire JavaScript. `class="btn ghost"` associe les classes CSS réutilisables ; les noms séparés par des espaces se cumulent. `href="contact/html/contact.html"` donne la destination relative au HTML courant ; chaque `..` remonte d’un dossier, ce qui permet de déplacer le projet sans nom de domaine fixe. Texte affiché : « contact me ». Le conserver dans le HTML rend le contenu disponible sans exécution JavaScript ; dans title, il nomme l’onglet. `</a>` ferme cet élément et délimite son contenu, afin de conserver une arborescence HTML correcte.
 
 ### Ligne 60
 
@@ -759,10 +759,10 @@ Ligne vide : aère la structure du fichier ; dans pre, les espaces et retours pe
 ### Ligne 93
 
 ```html
-        <a class="card" href="../../services/html/services.html">
+        <a class="card" href="services/html/services.html">
 ```
 
-`<a>` : lien de navigation, utilisable au clavier sans gestionnaire JavaScript. `class="card"` associe les classes CSS réutilisables ; les noms séparés par des espaces se cumulent. `href="../../services/html/services.html"` donne la destination relative au HTML courant ; chaque `..` remonte d’un dossier, ce qui permet de déplacer le projet sans nom de domaine fixe.
+`<a>` : lien de navigation, utilisable au clavier sans gestionnaire JavaScript. `class="card"` associe les classes CSS réutilisables ; les noms séparés par des espaces se cumulent. `href="services/html/services.html"` donne la destination relative au HTML courant ; chaque `..` remonte d’un dossier, ce qui permet de déplacer le projet sans nom de domaine fixe.
 
 ### Ligne 94
 
@@ -839,10 +839,10 @@ Ligne vide : aère la structure du fichier ; dans pre, les espaces et retours pe
 ### Ligne 103
 
 ```html
-        <a class="card" href="../../projects/html/projects.html">
+        <a class="card" href="projects/html/projects.html">
 ```
 
-`<a>` : lien de navigation, utilisable au clavier sans gestionnaire JavaScript. `class="card"` associe les classes CSS réutilisables ; les noms séparés par des espaces se cumulent. `href="../../projects/html/projects.html"` donne la destination relative au HTML courant ; chaque `..` remonte d’un dossier, ce qui permet de déplacer le projet sans nom de domaine fixe.
+`<a>` : lien de navigation, utilisable au clavier sans gestionnaire JavaScript. `class="card"` associe les classes CSS réutilisables ; les noms séparés par des espaces se cumulent. `href="projects/html/projects.html"` donne la destination relative au HTML courant ; chaque `..` remonte d’un dossier, ce qui permet de déplacer le projet sans nom de domaine fixe.
 
 ### Ligne 104
 
@@ -919,10 +919,10 @@ Ligne vide : aère la structure du fichier ; dans pre, les espaces et retours pe
 ### Ligne 113
 
 ```html
-        <a class="card" href="../../contact/html/contact.html">
+        <a class="card" href="contact/html/contact.html">
 ```
 
-`<a>` : lien de navigation, utilisable au clavier sans gestionnaire JavaScript. `class="card"` associe les classes CSS réutilisables ; les noms séparés par des espaces se cumulent. `href="../../contact/html/contact.html"` donne la destination relative au HTML courant ; chaque `..` remonte d’un dossier, ce qui permet de déplacer le projet sans nom de domaine fixe.
+`<a>` : lien de navigation, utilisable au clavier sans gestionnaire JavaScript. `class="card"` associe les classes CSS réutilisables ; les noms séparés par des espaces se cumulent. `href="contact/html/contact.html"` donne la destination relative au HTML courant ; chaque `..` remonte d’un dossier, ce qui permet de déplacer le projet sans nom de domaine fixe.
 
 ### Ligne 114
 
@@ -1015,10 +1015,10 @@ Ligne vide : aère la structure du fichier ; dans pre, les espaces et retours pe
 ### Ligne 125
 
 ```html
-      built with <a href="../../index/html/index.html">html · css · js</a> — © 2024 Mounir
+      built with <a href="index.html">html · css · js</a> — © 2024 Mounir
 ```
 
-Texte affiché : « built with ». Le conserver dans le HTML rend le contenu disponible sans exécution JavaScript ; dans title, il nomme l’onglet. `<a>` : lien de navigation, utilisable au clavier sans gestionnaire JavaScript. `href="../../index/html/index.html"` donne la destination relative au HTML courant ; chaque `..` remonte d’un dossier, ce qui permet de déplacer le projet sans nom de domaine fixe. Texte affiché : « html · css · js ». Le conserver dans le HTML rend le contenu disponible sans exécution JavaScript ; dans title, il nomme l’onglet. `</a>` ferme cet élément et délimite son contenu, afin de conserver une arborescence HTML correcte. Texte affiché : « — © 2024 Mounir ». Le conserver dans le HTML rend le contenu disponible sans exécution JavaScript ; dans title, il nomme l’onglet.
+Texte affiché : « built with ». Le conserver dans le HTML rend le contenu disponible sans exécution JavaScript ; dans title, il nomme l’onglet. `<a>` : lien de navigation, utilisable au clavier sans gestionnaire JavaScript. `href="index.html"` donne la destination relative au HTML courant ; chaque `..` remonte d’un dossier, ce qui permet de déplacer le projet sans nom de domaine fixe. Texte affiché : « html · css · js ». Le conserver dans le HTML rend le contenu disponible sans exécution JavaScript ; dans title, il nomme l’onglet. `</a>` ferme cet élément et délimite son contenu, afin de conserver une arborescence HTML correcte. Texte affiché : « — © 2024 Mounir ». Le conserver dans le HTML rend le contenu disponible sans exécution JavaScript ; dans title, il nomme l’onglet.
 
 ### Ligne 126
 
@@ -1047,10 +1047,10 @@ Ligne vide : aère la structure du fichier ; dans pre, les espaces et retours pe
 ### Ligne 129
 
 ```html
-    <script src="../js/index.js"></script>
+    <script src="index/js/index.js"></script>
 ```
 
-`<script>` : chargement du comportement JavaScript externe. `src="../js/index.js"` charge le fichier JavaScript relatif à cette page ; placé en fin de body, il peut accéder aux éléments déjà analysés. `</script>` ferme cet élément et délimite son contenu, afin de conserver une arborescence HTML correcte.
+`<script>` : chargement du comportement JavaScript externe. `src="index/js/index.js"` charge le fichier JavaScript relatif à cette page ; placé en fin de body, il peut accéder aux éléments déjà analysés. `</script>` ferme cet élément et délimite son contenu, afin de conserver une arborescence HTML correcte.
 
 ### Ligne 130
 
