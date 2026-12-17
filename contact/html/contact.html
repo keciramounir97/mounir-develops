@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact — Mounir develops.</title>
+    <link rel="stylesheet" href="../css/contact.css" />
+  </head>
+  <body>
+    <!-- particles -->
+    <div class="particles" id="particles">
+      <span class="particle particle-position-1" ></span>
+      <span class="particle particle-position-2" ></span>
+      <span class="particle particle-position-3" ></span>
+      <span class="particle particle-position-4" ></span>
+      <span class="particle particle-position-5" ></span>
+      <span class="particle particle-position-6" ></span>
+      <span class="particle particle-position-7" ></span>
+      <span class="particle particle-position-8" ></span>
+      <span class="particle particle-position-9" ></span>
+      <span class="particle particle-position-10" ></span>
+      <span class="particle particle-position-11" ></span>
+      <span class="particle particle-position-12" ></span>
+      <span class="particle particle-position-13" ></span>
+      <span class="particle particle-position-14" ></span>
+      <span class="particle particle-position-15" ></span>
+      <span class="particle particle-position-16" ></span>
+    </div>
+
+    <div class="cursor-glow" id="glow"></div>
+
+    <header>
+      <div class="nav">
+        <a class="logo" href="../../index/html/index.html">Mounir<span>develops.</span></a>
+        <nav class="menu">
+          <a href="../../index/html/index.html">home</a>
+          <a href="../../services/html/services.html">services</a>
+          <a href="../../projects/html/projects.html">projects</a>
+          <a class="active" href="../../contact/html/contact.html">contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="page-head">
+        <p class="tag">// let's talk</p>
+        <h1>Get in <span class="hl">touch</span>.</h1>
+        <p class="lead">
+          Have a project, a question or just want to say hi? Fill in the form
+          and I'll get back to you within 24 hours — usually much sooner.
+        </p>
+      </section>
+
+      <section class="contact-grid">
+        <div class="info">
+          <div class="info-card">
+            <div class="ico">@</div>
+            <div>
+              <h2>EMAIL</h2>
+              <a href="mailto:hello@mounirdevelops.com" >hello@mounirdevelops.com</a >
+              <small>Best for detailed briefs and project inquiries.</small>
+            </div>
+          </div>
+
+          <div class="info-card">
+            <div class="ico">◉</div>
+            <div>
+              <h2>LOCATION</h2>
+              <p>Remote — worldwide</p>
+              <small >Based in UTC+1, available for overlapping hours with most time
+                zones.</small >
+            </div>
+          </div>
+
+          <div class="info-card">
+            <div class="ico">◆</div>
+            <div>
+              <h2>ELSEWHERE</h2>
+              <p>
+                <a href="#">github.com/mounir</a><br />
+                <a href="#">linkedin.com/in/mounir</a>
+              </p>
+              <small >Open to freelance work and interesting collaborations.</small >
+            </div>
+          </div>
+
+          <div class="avail">
+            <span class="pulse"></span>
+            <p><b>Available</b> for new projects — starting from next week.</p>
+          </div>
+        </div>
+
+        <div class="form-wrap">
+          <h2>Send a message</h2>
+          <p class="hint">
+            Tell me a bit about what you need. The more context, the better the
+            reply.
+          </p>
+
+          <form id="contactForm" novalidate>
+            <div class="field" id="fieldName">
+              <label for="name">YOUR NAME</label>
+              <input type="text" id="name" name="name" placeholder="e.g. Jane Doe" autocomplete="name" />
+              <span class="err-msg">please enter your name</span>
+            </div>
+
+            <div class="field" id="fieldEmail">
+              <label for="email">EMAIL ADDRESS</label>
+              <input type="email" id="email" name="email" placeholder="e.g. jane@company.com" autocomplete="email" />
+              <span class="err-msg">please enter a valid email</span>
+            </div>
+
+            <div class="field" id="fieldMessage">
+              <label for="message">MESSAGE</label>
+              <textarea id="message" name="message" placeholder="Tell me about your project, timeline and budget..." ></textarea>
+              <span class="err-msg">please write a short message</span>
+            </div>
+
+            <button type="submit" class="btn primary">send message →</button>
+          </form>
+
+          <div class="success" id="successBox">
+            ✔ message sent — thanks for reaching out! I'll reply within 24
+            hours.
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      built with <a href="../../index/html/index.html">html · css · js</a> — © 2024 Mounir
+      develops.
+    </footer>
+
+    <script src="../js/contact.js"></script>
+  </body>
+</html>
